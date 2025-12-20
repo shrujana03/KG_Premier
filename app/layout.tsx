@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: 'RB First Connect',
+  title: 'KG PREMIER',
   description: 'Authorized Boost Mobile dealer with 80+ locations across 5 states',
   };
 

@@ -4,7 +4,7 @@ export default function Testimonials() {
         name: 'Sarah Johnson',
         location: 'Pittsburgh, PA',
         text:
-          'The staff at RB First Connect was incredibly helpful when I needed to switch carriers. They made the process smooth and answered all my questions.',
+          'The staff at KG PREMIER First Connect was incredibly helpful when I needed to switch carriers. They made the process smooth and answered all my questions.',
         img: '/girl.webp',
       },
       {

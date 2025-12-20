@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 export default function GrowingNetwork() {
   const slides = [
-    { id: "states", number: "5", label: "States Served", img: "/earth.webp" },
+    { id: "states", number: "7", label: "States Served", img: "/earth.webp" },
     { id: "customers", number: "500k+", label: "Customers Served", img: "/handshake.webp" },
     { id: "years", number: "13", label: "Years of Service", img: "/group.webp" },
   ];

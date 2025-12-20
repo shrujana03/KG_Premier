@@ -9,8 +9,8 @@ return (
 <div className="container-custom">
 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
 <div>
-<div className="mb-6"><Image src="/images/RBFC-LOGO.png" alt="RB First Connect Logo" width={48} height={48} /></div>
-<p className="text-secondary-300 mb-4">Authorized Boost Mobile dealer with 80+ locations across 5 states, providing exceptional mobile services to communities since 2010.</p>
+<div className="mb-6"><Image src="/kpremier.png" alt="RB First Connect Logo" width={48} height={48} /></div>
+<p className="text-secondary-300 mb-4">Authorized Boost Mobile dealer with 80+ locations across 7 states, providing exceptional mobile services to communities since 2010.</p>
 <div className="flex space-x-4 mt-6">{/* social icons */}</div>
 </div>
 
@@ -28,9 +28,10 @@ return (
 <div>
 <h4 className="text-white font-semibold text-lg mb-6">Contact Us</h4>
 <ul className="space-y-4">
-<li>RB First Connect HQ<br/>2009 Mackenzie way, Suite 100<br/>Cranberry Twp, PA 16066</li>
+<li>KG PREMIER <br/>12110 St Charles Rock Rd
+<br/>Bridgeton, MO 63044</li>
 <li><a href="tel:+14125400000">(412) 540-0000</a></li>
-<li><a href="mailto:info@rbfc.us">info@rbfc.us</a></li>
+<li><a href="mailto:info@rbfc.us">info@kg.us</a></li>
 </ul>
 </div>
 
@@ -50,7 +51,7 @@ return (
 
 <div className="border-t border-secondary-700 my-8"></div>
 <div className="flex flex-col md:flex-row justify-between items-center text-secondary-400 text-sm">
-<div className="mb-4 md:mb-0">© 2025 RB First Connect. All rights reserved.</div>
+<div className="mb-4 md:mb-0">© 2025 KG PREMIER. All rights reserved.</div>
 <div className="flex space-x-6"><a className="hover:text-primary-400" href="#">Privacy Policy</a><a className="hover:text-primary-400" href="#">Terms</a></div>
 </div>
 </div>
