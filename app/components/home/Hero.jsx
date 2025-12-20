@@ -4,75 +4,74 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen pt-24 md:pt-32 flex items-center justify-center overflow-hidden"
-    >
-      {/* Background Image */}
-      <div className="absolute inset-0 z-0">
-        {/* Overlay */}
-        <div className="absolute inset-0 bg-black/50 z-10" />
+      className="relative min-h-screen pt-28 md:pt-36 bg-white overflow-hidden">
+      {/* Subtle decorative shapes */}
+      <div className="absolute -top-32 -right-32 w-[420px] h-[420px] bg-primary-100 rounded-full blur-3xl opacity-60" />
+      <div className="absolute top-1/3 -left-40 w-[360px] h-[360px] bg-orange-100 rounded-full blur-3xl opacity-60" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(255,122,0,0.10),transparent_55%),radial-gradient(ellipse_at_bottom_right,rgba(59,130,246,0.08),transparent_55%)] pointer-events-none" />
 
-        {/* Full-bleed Image */}
-        <Image
-          src="/kpremier.png"
-          alt="Hero"
-          fill
-          priority
-          sizes="100vw"
-          className="object-contain"
-        />
-      </div>
+      <div className="container-custom relative z-10 px-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
 
-      {/* Content */}
-      <div className="container-custom mx-auto px-4 py-12 md:py-24 relative z-30">
-        <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-4xl md:text-7xl font-bold mb-8 leading-tight text-white flex flex-col items-center">
-            <span className="text-primary-500 tracking-wide">
-              Connecting Communities
+          {/* LEFT — COPY */}
+          <div className="order-2 md:order-1 text-center pt-6 md:text-left">
+            <span className="inline-block mb-4 px-4 py-1 rounded-full bg-primary-100 text-primary-700 text-sm font-medium">
+              One of the largest Boost Mobile partners
             </span>
-            <span className="text-primary-500 tracking-wide mt-2">
-              Through Technology
-            </span>
-          </h1>
+            <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold leading-tight text-neutral-900">
+  Connecting people
+  <span className="block mt-2 text-primary-600 whitespace-nowrap">
+    to reliable  access
+  </span>
+</h1>
 
-          <p className="text-xl mb-10 text-gray-300 max-w-2xl mx-auto">
-            Your local Boost Mobile dealer with 80+ stores across 5 states,
-            bringing reliable mobile services to your community.
-          </p>
 
-          <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <a
-              href="/stores"
-              className="px-8 py-4 rounded-md bg-primary-500 text-white font-medium"
-            >
-              Find a Store
-            </a>
-            <a
-              href="/careers"
-              className="px-8 py-4 rounded-md border-2 border-white text-white font-medium"
-            >
-              Join Our Team
-            </a>
+            <p className="mt-6 text-base sm:text-lg text-neutral-600 max-w-xl mx-auto md:mx-0">
+              With 80+ stores across multiple states, KP Premier delivers trusted
+              mobile services, local jobs, and community-first support — every day.
+            </p>
+
+            <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+              <a
+                href="/stores"
+                className="px-8 py-4 rounded-lg border border-neutral-300 text-neutral-800 font-medium hover:bg-neutral-100 transition"
+              >
+                Find a Store
+              </a>
+
+              <a
+                href="/careers"
+                className="px-8 py-4 mb-3 rounded-lg border border-neutral-300 text-neutral-800 font-medium hover:bg-neutral-100 transition"
+              >
+                Careers at KP Premier
+              </a>
+            </div>
           </div>
-        </div>
-      </div>
 
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center z-30">
-        <span className="text-white/70 text-sm mb-2">
-          Scroll to explore
-        </span>
-        <svg
-          className="text-primary-500 h-6 w-6"
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        >
-          <path d="m6 9 6 6 6-6" />
-        </svg>
+          {/* RIGHT — IMAGE */}
+         {/* RIGHT — IMAGE */}
+<div className="order-1 md:order-2 relative flex justify-center md:justify-end md:-mr-40 lg:-mr-64">
+  <Image
+    src="/kpremierq.png"
+    alt="KP Premier"
+    priority
+    width={1600}
+    height={1600}
+    className="
+      w-[420px]
+      sm:w-[600px]
+      md:w-[900px]
+      lg:w-[1150px]
+      xl:w-[1350px]
+      h-auto
+      object-contain
+    "
+  />
+</div>
+
+
+
+        </div>
       </div>
     </section>
   );

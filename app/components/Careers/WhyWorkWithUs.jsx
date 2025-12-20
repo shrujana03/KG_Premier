@@ -1,37 +1,62 @@
+'use client';
+
+import { motion } from 'framer-motion';
+import { FiArrowRight, FiTrendingUp, FiHeart, FiBookOpen } from 'react-icons/fi';
+
 export default function WhyWorkWithUs() {
     const items = [
-      { title: 'Growth Opportunities', text: 'With 80+ locations and continued expansion, there are abundant opportunities for advancement.' },
-      { title: 'Supportive Culture', text: "We foster a family-like atmosphere where team members feel valued and supported." },
-      { title: 'Industry Leading Training', text: "Receive comprehensive training to help you succeed in your role and advance your career." },
+      { title: 'Growth Opportunities', text: 'With 80+ locations and continued expansion, there are abundant opportunities for advancement.', icon: FiTrendingUp },
+      { title: 'Supportive Culture', text: "We foster a family-like atmosphere where team members feel valued and supported.", icon: FiHeart },
+      { title: 'Industry Leading Training', text: "Receive comprehensive training to help you succeed in your role and advance your career.", icon: FiBookOpen },
     ];
   
     return (
       <section className="py-20 bg-white">
-        <div className="container-custom grid grid-cols-1 lg:grid-cols-2 gap-5 items-center">
+        <div className="container-custom grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="relative"
+          >
+            <img src="/group.jpeg" alt="KP Premier Team" className="w-full h-auto object-cover rounded-[32px] shadow-xl" />
+          </motion.div>
           <div>
-            <div className="relative">
-              <img src="https://i.postimg.cc/1RbnGXMs/rbfcjoin.webp" alt="RBFC Team" className="w-full h-auto object-cover rounded-[32px]" />
-            </div>
-          </div>
-          <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">Why Work With Us?</h2>
+            <motion.h2
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="text-3xl md:text-4xl font-bold mb-6"
+            >
+              Why Work With Us?
+            </motion.h2>
             <p className="text-lg text-secondary-600 mb-8">
-              At RB First Connect, we believe our team members are our greatest asset. We're committed to creating a positive, supportive work environment where you can grow professionally while making a difference in the communities we serve.
+              At KP Premier, we believe our team members are our greatest asset. We're committed to creating a positive, supportive work environment where you can grow professionally while making a difference in the communities we serve.
             </p>
             <div className="space-y-6">
-              {items.map((item, idx) => (
-                <div key={idx} className="flex">
-                  <div className="flex-shrink-0 mt-1">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5 text-primary-500">
-                      <path d="m9 18 6-6-6-6"></path>
-                    </svg>
-                  </div>
-                  <div className="ml-3">
-                    <h3 className="text-lg font-semibold">{item.title}</h3>
-                    <p className="text-secondary-600">{item.text}</p>
-                  </div>
-                </div>
-              ))}
+              {items.map((item, idx) => {
+                const IconComponent = item.icon;
+                return (
+                  <motion.div
+                    key={idx}
+                    initial={{ opacity: 0, x: -20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: idx * 0.1 }}
+                    className="flex group"
+                  >
+                    <div className="flex-shrink-0 mt-1">
+                      <div className="rounded-full bg-primary-100 p-2 group-hover:bg-primary-200 transition-colors">
+                        <IconComponent className="h-5 w-5 text-primary-500" />
+                      </div>
+                    </div>
+                    <div className="ml-4">
+                      <h3 className="text-lg font-semibold mb-1">{item.title}</h3>
+                      <p className="text-secondary-600">{item.text}</p>
+                    </div>
+                  </motion.div>
+                );
+              })}
             </div>
           </div>
         </div>

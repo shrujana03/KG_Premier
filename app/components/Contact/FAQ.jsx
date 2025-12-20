@@ -3,11 +3,12 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { FiChevronDown } from 'react-icons/fi';
 
 const items = [
   {
     q: 'How do I transfer my number to Boost Mobile?',
-    a: 'Transferring your number is easy! Visit any RB First Connect location with your current phone, account number, and PIN from your current carrier. Our team will handle the rest.',
+    a: 'Transferring your number is easy! Visit any KP Premier location with your current phone, account number, and PIN from your current carrier. Our team will handle the rest.',
   },
   {
     q: 'Can I upgrade my current device?',
@@ -19,7 +20,7 @@ const items = [
   },
   {
     q: 'How do I pay my bill?',
-    a: 'You can pay your bill at any RB First Connect location, through the Boost Mobile app, or online at the Boost Mobile website. We accept cash, credit cards, and debit cards.',
+    a: 'You can pay your bill at any KP Premier location, through the Boost Mobile app, or online at the Boost Mobile website. We accept cash, credit cards, and debit cards.',
   },
 ];
 
@@ -32,17 +33,18 @@ export default function FAQ() {
         <motion.div key={i} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.06 }} className="bg-white rounded-2xl shadow-lg p-8 h-full">
           <button
             onClick={() => setOpenIndex(openIndex === i ? null : i)}
-            className="w-full text-left flex items-center justify-between"
+            className="w-full text-left flex items-center justify-between focus:outline-none"
             aria-expanded={openIndex === i}
           >
             <div>
               <h3 className="text-xl font-bold mb-2">{it.q}</h3>
             </div>
-            <div className="ml-4 text-secondary-500">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                <path d={openIndex === i ? 'M6 15l6-6 6 6' : 'M6 9l6 6 6-6'} />
-              </svg>
-            </div>
+            <motion.div
+              animate={{ rotate: openIndex === i ? 180 : 0 }}
+              className="ml-4 text-secondary-500"
+            >
+              <FiChevronDown className="w-5 h-5" />
+            </motion.div>
           </button>
 
           <AnimatePresence>

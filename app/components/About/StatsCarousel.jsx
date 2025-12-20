@@ -3,6 +3,7 @@
 
 import { useEffect, useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { FiMapPin, FiUsers, FiClock } from 'react-icons/fi';
 
 const slides = [
   {
@@ -10,21 +11,24 @@ const slides = [
     title: 'States Served',
     value: '5',
     subtitle: 'States Served',
-    img: '/images/map-marked-with-pins.jpg',
+    icon: FiMapPin,
+    gradient: 'from-blue-500 to-blue-600',
   },
   {
     id: 'customers',
     title: 'Customers Served',
     value: '500k+',
     subtitle: 'Customers Served',
-    img: '/images/avatar-1.jpg', // placeholder — you can replace
+    icon: FiUsers,
+    gradient: 'from-green-500 to-green-600',
   },
   {
     id: 'years',
     title: 'Years of Service',
     value: '13',
     subtitle: 'Years of Service',
-    img: '/images/avatar-2.jpg',
+    icon: FiClock,
+    gradient: 'from-orange-500 to-orange-600',
   },
 ];
 
@@ -50,10 +54,11 @@ export default function StatsCarousel({ autoPlay = true, interval = 4500 }) {
     }
   }
 
+  const IconComponent = slides[index].icon;
+
   return (
     <div className="relative max-w-4xl mx-auto">
       <div className="w-full h-[420px] rounded-2xl overflow-hidden relative shadow-xl">
-        {/* background image (fallback solid bg if image missing) */}
         <AnimatePresence mode="wait">
           <motion.div
             key={slides[index].id}
@@ -61,18 +66,34 @@ export default function StatsCarousel({ autoPlay = true, interval = 4500 }) {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.6 }}
-            className="absolute inset-0 w-full h-full"
+            className={`absolute inset-0 w-full h-full bg-gradient-to-br ${slides[index].gradient}`}
           >
-            <div
-              className="w-full h-full bg-cover bg-center"
-              style={{
-                backgroundImage: `url(${slides[index].img})`,
-              }}
-            />
-            <div className="absolute inset-0 bg-black/25" />
+            <div className="absolute inset-0 bg-black/20" />
             <div className="absolute inset-0 flex flex-col items-center justify-center text-white px-4">
-              <div className="text-6xl md:text-7xl font-extrabold">{slides[index].value}</div>
-              <p className="text-2xl font-semibold mt-2">{slides[index].subtitle}</p>
+              <motion.div
+                initial={{ scale: 0 }}
+                animate={{ scale: 1 }}
+                transition={{ delay: 0.2, type: "spring" }}
+                className="mb-6"
+              >
+                <IconComponent className="w-24 h-24 opacity-90" />
+              </motion.div>
+              <motion.div
+                initial={{ y: 20, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ delay: 0.3 }}
+                className="text-6xl md:text-7xl font-extrabold"
+              >
+                {slides[index].value}
+              </motion.div>
+              <motion.p
+                initial={{ y: 20, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ delay: 0.4 }}
+                className="text-2xl font-semibold mt-4"
+              >
+                {slides[index].subtitle}
+              </motion.p>
             </div>
           </motion.div>
         </AnimatePresence>

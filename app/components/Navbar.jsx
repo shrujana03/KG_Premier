@@ -27,10 +27,10 @@ export default function Navbar() {
     >
       <div className="container-custom flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" aria-label="Home" className="z-10 flex items-center gap-3">
+        <Link href="/" aria-label="Home" className="z-10 flex items-center gap-3 focus:outline-none">
           <Image
-            src="/kpremier.png"
-            alt="RB First Connect"
+            src="/kpremierq.png" 
+            alt="KP Premier"
             width={48}
             height={48}
             priority
@@ -40,7 +40,7 @@ export default function Navbar() {
         {/* Desktop Menu */}
         <div className="hidden lg:flex items-center space-x-8">
           <Link
-            className={`font-medium text-base font-semibold ${
+            className={`font-medium text-base font-semibold focus:outline-none ${
               scrolled ? "text-primary-600" : "text-primary-500"
             } hover:text-primary-500`}
             href="/"
@@ -52,8 +52,8 @@ export default function Navbar() {
             <Link
               key={item}
               href={`/${item.toLowerCase()}`}
-              className={`font-medium text-base ${
-                scrolled ? "text-gray-800" : "text-white"
+              className={`font-medium text-base focus:outline-none ${
+                scrolled ? "text-gray-800" : "text-gray-800"
               } hover:text-primary-500`}
             >
               {item}
@@ -63,7 +63,7 @@ export default function Navbar() {
 
         {/* Mobile Button */}
         <button
-          className={`lg:hidden z-10 p-2 ${
+          className={`lg:hidden z-10 p-2 focus:outline-none ${
             scrolled ? "text-gray-800" : "text-white"
           }`}
           aria-label="Toggle menu"
@@ -95,7 +95,7 @@ export default function Navbar() {
               <Link
                 key={item}
                 href={`/${item.toLowerCase()}`}
-                className="text-gray-800"
+                className="text-gray-800 focus:outline-none"
                 onClick={() => setOpen(false)}
               >
                 {item}

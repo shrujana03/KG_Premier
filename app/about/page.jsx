@@ -9,8 +9,8 @@ import JourneyTimeline from '../components/About/JourneyTimeline';
 import Leadership from '../components/About/Leadership';
 
 export const metadata = {
-  title: 'About — RB First Connect',
-  description: 'RB First Connect — Our story, mission, values and leadership.',
+  title: 'About — KP Premier',
+  description: 'KP Premier — Our story, mission, values and leadership.',
 };
 
 export default function AboutPage() {

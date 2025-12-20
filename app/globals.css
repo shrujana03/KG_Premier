@@ -22,6 +22,8 @@ html,body,#root{height:100%;}
 .container-custom{max-width:1200px;margin-left:auto;margin-right:auto;padding-left:1rem;padding-right:1rem}
 
 
-/* accessibility: focus outline */
-:focus{outline:2px solid var(--primary-500);outline-offset:2px}
+/* Remove default focus outlines - handled per component */
+*:focus {
+  outline: none;
+}
 

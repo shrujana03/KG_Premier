@@ -6,9 +6,9 @@ export default function MissionVision() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
               <img
-                alt="RBFC Team Meeting"
+                alt="KP Premier Team Meeting"
                 className="rounded-2xl shadow-xl w-full h-auto object-cover"
-                src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                src="/about.jpeg"
               />
             </div>
   
@@ -27,12 +27,12 @@ export default function MissionVision() {
               </p>
   
               <div className="mt-8">
-                <div className="text-center text-left">
-                  <div className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-primary-400 via-primary-500 to-primary-600 mb-2">
-                    <span>500,000</span>+
+                <div className="text-left">
+                  <div className="text-4xl md:text-5xl font-bold mb-2">
+                    <span className="text-primary-500">500,000</span>
+                    <span className="text-primary-600">+</span>
                   </div>
-                  <div className="text-lg text-secondary-800 font-medium relative">
-                    <div className="absolute -inset-x-6 -inset-y-2 bg-white/90 rounded-lg -z-10" />
+                  <div className="text-lg text-secondary-800 font-medium">
                     Customers Served
                   </div>
                 </div>
