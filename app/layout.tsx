@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: 'KG PREMIER',
-  description: 'Authorized Boost Mobile dealer with 80+ locations across 5 states',
+  description: 'Authorized Boost Mobile dealer with 77 locations across 9 states',
   };
 
 export default function RootLayout({

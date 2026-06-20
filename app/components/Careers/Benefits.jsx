@@ -22,14 +22,14 @@ export default function Benefits() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1 }}
-                className="bg-white rounded-2xl p-8 h-full border border-secondary-100 hover:border-primary-300 hover:shadow-lg group relative overflow-hidden cursor-pointer transition-all duration-300"
-                whileHover={{ scale: 1.05 }}
+                className="bg-white rounded-2xl p-8 h-full border border-secondary-100 hover:border-primary-300 hover:shadow-2xl hover:shadow-primary-500/10 group relative overflow-hidden cursor-pointer transition-all duration-300"
+                whileHover={{ y: -6 }}
               >
                 <motion.div
                   whileHover={{ scale: 1.1, rotate: 5 }}
-                  className="mb-6 relative rounded-full bg-primary-50 p-4 inline-block group-hover:bg-primary-100 transition-colors"
+                  className="mb-6 relative rounded-2xl bg-gradient-to-br from-primary-400 to-primary-600 p-4 inline-block shadow-lg shadow-primary-500/30"
                 >
-                  <IconComponent className="w-10 h-10 text-primary-500" />
+                  <IconComponent className="w-10 h-10 text-white" />
                 </motion.div>
                 <h3 className="text-xl font-bold mb-3 group-hover:text-primary-500 transition-colors duration-300">{b.title}</h3>
                 <p className="text-secondary-600 relative z-10">{b.text}</p>

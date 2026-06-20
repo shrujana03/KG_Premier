@@ -9,7 +9,7 @@ const slides = [
   {
     id: 'states',
     title: 'States Served',
-    value: '5',
+    value: '9',
     subtitle: 'States Served',
     icon: FiMapPin,
     gradient: 'from-blue-500 to-blue-600',

@@ -6,8 +6,8 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
 export const metadata = {
-  title: 'Careers - KP Premier',
-  description: 'Join our team at KP Premier and build a rewarding career.',
+  title: 'Careers - KG Premier',
+  description: 'Join our team at KG Premier and build a rewarding career.',
 };
 
 export default function CareersPage() {

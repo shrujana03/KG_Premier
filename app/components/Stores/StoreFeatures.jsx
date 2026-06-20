@@ -33,9 +33,9 @@ export default function StoreFeatures() {
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Why Visit Our Stores?</h2>
           <p className="text-xl text-secondary-600 max-w-2xl mx-auto">
-            Every KP Premier location is committed to providing you with exceptional service and the best mobile solutions.
+            Every KG Premier location is committed to providing you with exceptional service and the best mobile solutions.
           </p>
-          <div className="h-1 w-24 bg-primary-500 mt-6 mx-auto"></div>
+          <div className="h-1.5 w-24 rounded-full bg-gradient-to-r from-primary-400 to-primary-600 mt-6 mx-auto"></div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -48,11 +48,11 @@ export default function StoreFeatures() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1 }}
-                className="bg-white rounded-xl p-6 shadow-lg border border-secondary-100 hover:shadow-xl transition-all text-center group"
+                className="bg-white rounded-xl p-6 shadow-lg border border-secondary-100 hover:shadow-2xl hover:shadow-primary-500/10 hover:-translate-y-1.5 transition-all text-center group"
               >
                 <motion.div
                   whileHover={{ scale: 1.1, rotate: 5 }}
-                  className="inline-flex items-center justify-center w-16 h-16 bg-primary-100 rounded-full mb-4 text-primary-600 group-hover:bg-primary-200 transition-colors"
+                  className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-primary-400 to-primary-600 rounded-2xl mb-4 text-white shadow-lg shadow-primary-500/30"
                 >
                   <IconComponent className="w-8 h-8" />
                 </motion.div>

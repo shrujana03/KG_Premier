@@ -7,8 +7,8 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
 export const metadata = {
-  title: 'Contact — KP Premier',
-  description: 'Contact KP Premier — get support, locations, hours and more.',
+  title: 'Contact — KG Premier',
+  description: 'Contact KG Premier — get support, locations, hours and more.',
 };
 
 export default function ContactPage() {
@@ -33,7 +33,7 @@ export default function ContactPage() {
               <p className="text-xl text-secondary-600">
                 Find quick answers to common questions about our services.
               </p>
-              <div className="h-1 w-24 bg-primary-500 mt-6 mx-auto" />
+              <div className="h-1.5 w-24 rounded-full bg-gradient-to-r from-primary-400 to-primary-600 mt-6 mx-auto" />
             </div>
 
             <FAQ />

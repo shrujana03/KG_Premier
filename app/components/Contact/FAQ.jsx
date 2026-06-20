@@ -8,7 +8,7 @@ import { FiChevronDown } from 'react-icons/fi';
 const items = [
   {
     q: 'How do I transfer my number to Boost Mobile?',
-    a: 'Transferring your number is easy! Visit any KP Premier location with your current phone, account number, and PIN from your current carrier. Our team will handle the rest.',
+    a: 'Transferring your number is easy! Visit any KG Premier location with your current phone, account number, and PIN from your current carrier. Our team will handle the rest.',
   },
   {
     q: 'Can I upgrade my current device?',
@@ -20,7 +20,7 @@ const items = [
   },
   {
     q: 'How do I pay my bill?',
-    a: 'You can pay your bill at any KP Premier location, through the Boost Mobile app, or online at the Boost Mobile website. We accept cash, credit cards, and debit cards.',
+    a: 'You can pay your bill at any KG Premier location, through the Boost Mobile app, or online at the Boost Mobile website. We accept cash, credit cards, and debit cards.',
   },
 ];
 
@@ -30,7 +30,7 @@ export default function FAQ() {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
       {items.map((it, i) => (
-        <motion.div key={i} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.06 }} className="bg-white rounded-2xl shadow-lg p-8 h-full">
+        <motion.div key={i} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.06 }} className={`bg-white rounded-2xl shadow-lg p-8 h-full border transition-colors ${openIndex === i ? 'border-primary-300' : 'border-secondary-100'}`}>
           <button
             onClick={() => setOpenIndex(openIndex === i ? null : i)}
             className="w-full text-left flex items-center justify-between focus:outline-none"
@@ -41,7 +41,7 @@ export default function FAQ() {
             </div>
             <motion.div
               animate={{ rotate: openIndex === i ? 180 : 0 }}
-              className="ml-4 text-secondary-500"
+              className={`ml-4 flex-shrink-0 rounded-full p-2 transition-colors ${openIndex === i ? 'bg-primary-100 text-primary-600' : 'bg-secondary-100 text-secondary-500'}`}
             >
               <FiChevronDown className="w-5 h-5" />
             </motion.div>

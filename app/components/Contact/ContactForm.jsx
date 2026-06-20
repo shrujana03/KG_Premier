@@ -14,11 +14,24 @@ export default function ContactForm() {
     setSending(true);
     setStatus(null);
 
-    // Simulate sending — replace with actual API call if needed
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+    formData.append('access_key', process.env.NEXT_PUBLIC_WEB3FORMS_KEY);
+
     try {
-      await new Promise((r) => setTimeout(r, 900));
-      setStatus({ ok: true, message: 'Message sent. We will get back to you shortly.' });
-      e.currentTarget.reset();
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: formData,
+      });
+      const result = await res.json();
+
+      if (result.success) {
+        setStatus({ ok: true, message: 'Message sent. We will get back to you shortly.' });
+        form.reset();
+      } else {
+        setStatus({ ok: false, message: 'Something went wrong — try again later.' });
+      }
     } catch (err) {
       setStatus({ ok: false, message: 'Something went wrong — try again later.' });
     } finally {
@@ -33,7 +46,9 @@ export default function ContactForm() {
       transition={{ duration: 0.6 }}
       className="bg-white rounded-2xl shadow-xl p-8 border border-secondary-100"
     >
-      <h2 className="text-3xl font-bold mb-6">Send Us a Message</h2>
+      <h2 className="text-3xl font-bold mb-6">
+        Send Us a <span className="text-gradient-primary">Message</span>
+      </h2>
 
       <form onSubmit={handleSubmit} noValidate>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -54,14 +69,7 @@ export default function ContactForm() {
           </div>
           <div>
             <label htmlFor="subject" className="block text-secondary-800 font-medium mb-2">Subject *</label>
-            <select id="subject" name="subject" required className="w-full px-4 py-3 rounded-lg border border-secondary-200 focus:outline-none focus:border-primary-500 transition-colors">
-              <option value="">Select a subject</option>
-              <option>General Inquiry</option>
-              <option>Store Information</option>
-              <option>Technical Support</option>
-              <option>Billing Question</option>
-              <option>Partnership Opportunity</option>
-            </select>
+            <input id="subject" name="subject" required className="w-full px-4 py-3 rounded-lg border border-secondary-200 focus:outline-none focus:border-primary-500 transition-colors" placeholder="What's this about?" />
           </div>
         </div>
 
@@ -71,16 +79,14 @@ export default function ContactForm() {
         </div>
 
         <div className="relative">
-          <motion.button
+          <button
             type="submit"
             disabled={sending}
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            className="inline-flex items-center justify-center rounded-full font-medium transition-all bg-primary-500 text-gray-800 hover:bg-primary-600 active:bg-primary-700 shadow-lg hover:shadow-xl text-lg px-8 py-4 w-full disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none"
+            className="btn-primary text-lg w-full disabled:opacity-50 disabled:cursor-not-allowed"
           >
-            <FiSend className="mr-2 w-5 h-5" />
+            <FiSend className="w-5 h-5" />
             {sending ? 'Sending...' : 'Send Message'}
-          </motion.button>
+          </button>
         </div>
 
         {status && (

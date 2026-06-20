@@ -5,8 +5,8 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
 export const metadata = {
-  title: 'Store Locations — KP Premier',
-  description: 'Find a KP Premier store near you. With 80+ locations across multiple states, we\'re here to serve you.',
+  title: 'Store Locations — KG Premier',
+  description: 'Find a KG Premier store near you. With 77 locations across 9 states, we\'re here to serve you.',
 };
 
 export default function StoresPage() {

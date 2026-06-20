@@ -6,11 +6,10 @@ import StatsCarousel from '../components/About/StatsCarousel';
 import MissionVision from '../components/About/MissionVision';
 import Values from '../components/About/Values';
 import JourneyTimeline from '../components/About/JourneyTimeline';
-import Leadership from '../components/About/Leadership';
 
 export const metadata = {
-  title: 'About — KP Premier',
-  description: 'KP Premier — Our story, mission, values and leadership.',
+  title: 'About — KG Premier',
+  description: 'KG Premier — Our story, mission, values and leadership.',
 };
 
 export default function AboutPage() {
@@ -32,8 +31,6 @@ export default function AboutPage() {
         <Values />
 
         <JourneyTimeline />
-
-        <Leadership />
       </main>
 
       <Footer />

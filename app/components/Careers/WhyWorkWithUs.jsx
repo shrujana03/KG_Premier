@@ -5,7 +5,7 @@ import { FiArrowRight, FiTrendingUp, FiHeart, FiBookOpen } from 'react-icons/fi'
 
 export default function WhyWorkWithUs() {
     const items = [
-      { title: 'Growth Opportunities', text: 'With 80+ locations and continued expansion, there are abundant opportunities for advancement.', icon: FiTrendingUp },
+      { title: 'Growth Opportunities', text: 'With 77 locations and continued expansion, there are abundant opportunities for advancement.', icon: FiTrendingUp },
       { title: 'Supportive Culture', text: "We foster a family-like atmosphere where team members feel valued and supported.", icon: FiHeart },
       { title: 'Industry Leading Training', text: "Receive comprehensive training to help you succeed in your role and advance your career.", icon: FiBookOpen },
     ];
@@ -19,7 +19,8 @@ export default function WhyWorkWithUs() {
             viewport={{ once: true }}
             className="relative"
           >
-            <img src="/group.jpeg" alt="KP Premier Team" className="w-full h-auto object-cover rounded-[32px] shadow-xl" />
+            <div className="absolute -inset-4 bg-gradient-to-br from-primary-200 to-orange-100 rounded-[2.5rem] blur-2xl opacity-60 -z-10" />
+            <img src="/group.jpeg" alt="KG Premier Team" className="w-full h-auto object-cover rounded-[32px] shadow-2xl" />
           </motion.div>
           <div>
             <motion.h2
@@ -31,7 +32,7 @@ export default function WhyWorkWithUs() {
               Why Work With Us?
             </motion.h2>
             <p className="text-lg text-secondary-600 mb-8">
-              At KP Premier, we believe our team members are our greatest asset. We're committed to creating a positive, supportive work environment where you can grow professionally while making a difference in the communities we serve.
+              At KG Premier, we believe our team members are our greatest asset. We're committed to creating a positive, supportive work environment where you can grow professionally while making a difference in the communities we serve.
             </p>
             <div className="space-y-6">
               {items.map((item, idx) => {
@@ -46,8 +47,8 @@ export default function WhyWorkWithUs() {
                     className="flex group"
                   >
                     <div className="flex-shrink-0 mt-1">
-                      <div className="rounded-full bg-primary-100 p-2 group-hover:bg-primary-200 transition-colors">
-                        <IconComponent className="h-5 w-5 text-primary-500" />
+                      <div className="rounded-full bg-gradient-to-br from-primary-400 to-primary-600 p-2 shadow-md shadow-primary-500/30">
+                        <IconComponent className="h-5 w-5 text-white" />
                       </div>
                     </div>
                     <div className="ml-4">
