@@ -22,6 +22,9 @@ export default function Testimonials() {
 
           {/* Header */}
           <div className="max-w-3xl mb-14 text-center mx-auto">
+            <span className="inline-block mb-4 px-4 py-1.5 rounded-full bg-primary-50 text-primary-700 text-sm font-bold">
+              Testimonials
+            </span>
             <h2 className="text-4xl md:text-5xl font-black tracking-tight text-secondary-900 mb-4">What Our Customers Say</h2>
             <p className="text-xl text-secondary-600">
               Hear from our satisfied customers across our network of stores.
@@ -29,40 +32,36 @@ export default function Testimonials() {
           </div>
 
           {/* Testimonials */}
-          <div className="relative max-w-4xl mx-auto">
-            {items.map((it, idx) => {
-              const isAccent = idx % 2 === 1;
-              return (
-                <figure
-                  key={it.name}
-                  className="bg-white rounded-xl shadow-sm p-8 md:p-12 mb-6 border border-secondary-200"
-                >
-                  <div className="flex flex-col md:flex-row gap-8 items-center">
+          <div className="relative max-w-4xl mx-auto grid gap-6 md:grid-cols-2">
+            {items.map((it) => (
+              <figure
+                key={it.name}
+                className="card-lift relative bg-white rounded-2xl shadow-sm p-8 md:p-10 border border-secondary-200 overflow-hidden"
+              >
+                {/* oversized quote mark accent */}
+                <span className="pointer-events-none absolute -top-2 right-5 text-8xl font-black leading-none text-primary-100 select-none">
+                  &rdquo;
+                </span>
 
-                    {/* Person Image */}
-                    <div
-                      className={`w-24 h-24 md:w-32 md:h-32 flex-shrink-0 rounded-full border-2 overflow-hidden ${
-                        isAccent ? 'border-amber-200' : 'border-primary-200'
-                      }`}
-                    >
-                      <img
-                        src={it.img}
-                        alt={it.name}
-                        className="w-full h-full object-cover"
-                      />
-                    </div>
+                <blockquote className="relative text-lg md:text-xl mb-8 text-secondary-800 leading-relaxed">
+                  &ldquo;{it.text}&rdquo;
+                </blockquote>
 
-                    <figcaption className="flex-1">
-                      <blockquote className="text-xl mb-6 text-secondary-800">&ldquo;{it.text}&rdquo;</blockquote>
-                      <div className={`font-bold text-lg ${isAccent ? 'text-amber-600' : 'text-primary-600'}`}>
-                        {it.name}
-                      </div>
-                      <div className="text-secondary-500">{it.location}</div>
-                    </figcaption>
+                <figcaption className="relative flex items-center gap-4">
+                  <div className="w-14 h-14 flex-shrink-0 rounded-full border-2 border-primary-200 overflow-hidden ring-2 ring-primary-50">
+                    <img
+                      src={it.img}
+                      alt={it.name}
+                      className="w-full h-full object-cover"
+                    />
                   </div>
-                </figure>
-              );
-            })}
+                  <div>
+                    <div className="font-bold text-lg text-secondary-900">{it.name}</div>
+                    <div className="text-primary-600 text-sm font-medium">{it.location}</div>
+                  </div>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </section>

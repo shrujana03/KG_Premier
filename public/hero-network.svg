@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" width="1600" height="900" role="img" aria-label="A group of friends connected to a reliable mobile network">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#fff7f0"/>
+      <stop offset="55%" stop-color="#ffe8d6"/>
+      <stop offset="100%" stop-color="#ffd9b0"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="70%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#ffd9b0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffd9b0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="groundBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffc28f"/>
+      <stop offset="100%" stop-color="#ffb074"/>
+    </linearGradient>
+    <linearGradient id="groundFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8a3a"/>
+      <stop offset="100%" stop-color="#e65a00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#sun)"/>
+
+  <!-- Signal coverage rings radiating from the tower (right) -->
+  <g stroke="#ff7a1f" fill="none">
+    <circle cx="1370" cy="240" r="120" stroke-width="3" opacity="0.55"/>
+    <circle cx="1370" cy="240" r="215" stroke-width="3" opacity="0.4"/>
+    <circle cx="1370" cy="240" r="320" stroke-width="3" opacity="0.28"/>
+    <circle cx="1370" cy="240" r="440" stroke-width="3" opacity="0.18"/>
+    <circle cx="1370" cy="240" r="560" stroke-width="3" opacity="0.1"/>
+  </g>
+
+  <!-- Two-tone ground -->
+  <rect x="0" y="600" width="1600" height="300" fill="url(#groundBack)"/>
+  <rect x="0" y="660" width="1600" height="240" fill="url(#groundFront)"/>
+
+  <!-- Cell / signal tower — right -->
+  <g stroke="#9c3700" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M1370 240 L1332 660 M1370 240 L1408 660"/>
+    <path d="M1344 410 L1396 410 M1338 470 L1402 470 M1333 530 L1407 530 M1327 590 L1413 590"/>
+    <path d="M1344 410 L1396 470 M1396 410 L1344 470 M1338 470 L1402 530 M1402 470 L1338 530 M1333 530 L1407 590 M1407 530 L1333 590"/>
+    <path d="M1370 240 L1370 200"/>
+  </g>
+  <g stroke="#ff6900" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M1370 196 q34 -6 60 18 M1370 196 q52 -10 92 28"/>
+    <path d="M1370 196 q-34 -6 -60 18 M1370 196 q-52 -10 -92 28"/>
+  </g>
+  <circle cx="1370" cy="190" r="9" fill="#ff6900"/>
+
+  <!-- Soft shadows so the group is grounded -->
+  <g fill="#9c3700" opacity="0.18">
+    <ellipse cx="72" cy="752" rx="34" ry="7"/>
+    <ellipse cx="148" cy="752" rx="38" ry="8"/>
+    <ellipse cx="220" cy="752" rx="30" ry="6"/>
+    <ellipse cx="288" cy="752" rx="34" ry="7"/>
+    <ellipse cx="356" cy="752" rx="32" ry="6"/>
+    <ellipse cx="426" cy="752" rx="36" ry="7"/>
+  </g>
+
+  <!-- Group of friends (kids) in the bottom-left corner — varied warm tones, not grey -->
+  <g transform="translate(72 750) scale(0.9)">
+    <circle cx="0" cy="-86" r="24" fill="#c24700"/>
+    <path d="M-28 0 C-28 -62 28 -62 28 0 Z" fill="#c24700"/>
+  </g>
+  <g transform="translate(148 750) scale(1.05)">
+    <circle cx="0" cy="-86" r="24" fill="#7a2c00"/>
+    <path d="M-28 0 C-28 -62 28 -62 28 0 Z" fill="#7a2c00"/>
+  </g>
+  <g transform="translate(220 750) scale(0.82)">
+    <circle cx="0" cy="-86" r="24" fill="#ff7a1f"/>
+    <path d="M-28 0 C-28 -62 28 -62 28 0 Z" fill="#ff7a1f"/>
+  </g>
+  <g transform="translate(288 750) scale(0.98)">
+    <circle cx="0" cy="-86" r="24" fill="#9c3700"/>
+    <path d="M-28 0 C-28 -62 28 -62 28 0 Z" fill="#9c3700"/>
+  </g>
+  <g transform="translate(356 750) scale(0.86)">
+    <circle cx="0" cy="-86" r="24" fill="#ff9d57"/>
+    <path d="M-28 0 C-28 -62 28 -62 28 0 Z" fill="#ff9d57"/>
+  </g>
+  <g transform="translate(426 750) scale(1.0)">
+    <circle cx="0" cy="-86" r="24" fill="#e65a00"/>
+    <path d="M-28 0 C-28 -62 28 -62 28 0 Z" fill="#e65a00"/>
+  </g>
+</svg>

@@ -7,7 +7,7 @@ export default function GrowingNetwork() {
   const slides = [
     { id: "states", number: "9", label: "States Served", img: "/earth.webp" },
     { id: "customers", number: "500k+", label: "Customers Served", img: "/handshake.webp" },
-    { id: "years", number: "13", label: "Years of Service", img: "/group.webp" },
+    { id: "years", number: "25", label: "Years of Service", img: "/group.webp" },
   ];
 
   const [index, setIndex] = useState(0);
@@ -24,10 +24,13 @@ export default function GrowingNetwork() {
     <section className="py-20 relative bg-secondary-900">
       <div className="container-custom relative z-10">
 
-        {/* Title (unchanged) */}
+        {/* Title */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-white mb-4">Our Growing Network</h2>
-          <p className="text-xl text-white/90 max-w-3xl mx-auto">
+          <span className="inline-block mb-4 px-4 py-1.5 rounded-full bg-primary-500/15 text-primary-400 text-sm font-bold border border-primary-500/30 tracking-wide uppercase">
+            Nationwide Reach
+          </span>
+          <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white mb-4">Our Growing Network</h2>
+          <p className="text-xl text-white/80 max-w-3xl mx-auto">
             As one of the largest Boost Mobile dealers in the nation, we're proud of our expansion and
             commitment to connecting communities.
           </p>
@@ -51,11 +54,11 @@ export default function GrowingNetwork() {
                   style={{ backgroundImage: `url(${slides[index].img})` }}
                 />
 
-                <div className="absolute inset-0 bg-black/25" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-black/20" />
 
                 {/* Text */}
                 <div className="absolute inset-0 flex flex-col items-center justify-center text-white px-4">
-                  <div className="text-6xl md:text-7xl font-extrabold">{slides[index].number}</div>
+                  <div className="text-6xl md:text-8xl font-black tracking-tight text-primary-400 drop-shadow-lg">{slides[index].number}</div>
                   <p className="text-2xl font-semibold mt-2">{slides[index].label}</p>
                 </div>
               </motion.div>
@@ -74,8 +77,8 @@ export default function GrowingNetwork() {
                 <div
                   className={`relative transition-all duration-300 ${
                     i === index
-                      ? "w-14 h-7 rounded-full bg-white shadow-lg"
-                      : "w-8 h-4 rounded-full bg-white/40"
+                      ? "w-14 h-4 rounded-full bg-primary-500 shadow-lg shadow-primary-500/40"
+                      : "w-4 h-4 rounded-full bg-white/40 hover:bg-white/60"
                   }`}
                 ></div>
               </button>

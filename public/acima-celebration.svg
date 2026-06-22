@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" width="1600" height="900" role="img" aria-label="Celebration confetti">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#fff7f0"/>
+      <stop offset="60%" stop-color="#ffefe1"/>
+      <stop offset="100%" stop-color="#ffe1c7"/>
+    </linearGradient>
+    <radialGradient id="cburst" cx="74%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#cbg)"/>
+  <rect width="1600" height="900" fill="url(#cburst)"/>
+
+  <!-- Streamers -->
+  <g fill="none" stroke-width="7" stroke-linecap="round" opacity="0.85">
+    <path d="M1180 -20 q60 120 -10 230 q-70 110 20 240" stroke="#ff8a3a"/>
+    <path d="M1360 -20 q-50 130 30 250 q70 110 -10 220" stroke="#ffc28f"/>
+    <path d="M250 -20 q40 110 -20 210" stroke="#ff9d57"/>
+  </g>
+
+  <!-- Confetti: top + right heavier, center kept light for the copy -->
+  <g>
+    <!-- rectangles -->
+    <g>
+      <rect x="120" y="70" width="26" height="12" rx="2" fill="#ff6900" transform="rotate(28 133 76)"/>
+      <rect x="360" y="40" width="24" height="11" rx="2" fill="#e65a00" transform="rotate(-22 372 45)"/>
+      <rect x="560" y="90" width="26" height="12" rx="2" fill="#ff9d57" transform="rotate(40 573 96)"/>
+      <rect x="760" y="50" width="24" height="11" rx="2" fill="#ff6900" transform="rotate(-35 772 55)"/>
+      <rect x="980" y="80" width="26" height="12" rx="2" fill="#ffc28f" transform="rotate(18 993 86)"/>
+      <rect x="1180" y="50" width="26" height="12" rx="2" fill="#e65a00" transform="rotate(-28 1193 56)"/>
+      <rect x="1320" y="120" width="24" height="11" rx="2" fill="#ff8a3a" transform="rotate(34 1332 125)"/>
+      <rect x="1460" y="60" width="26" height="12" rx="2" fill="#ff6900" transform="rotate(-18 1473 66)"/>
+      <rect x="1100" y="240" width="24" height="11" rx="2" fill="#ff9d57" transform="rotate(44 1112 245)"/>
+      <rect x="1380" y="300" width="26" height="12" rx="2" fill="#e65a00" transform="rotate(-30 1393 306)"/>
+      <rect x="1240" y="420" width="24" height="11" rx="2" fill="#ff8a3a" transform="rotate(22 1252 425)"/>
+      <rect x="1480" y="460" width="26" height="12" rx="2" fill="#ffc28f" transform="rotate(-38 1493 466)"/>
+      <rect x="60" y="300" width="24" height="11" rx="2" fill="#ff9d57" transform="rotate(30 72 305)"/>
+      <rect x="160" y="520" width="26" height="12" rx="2" fill="#ffc28f" transform="rotate(-26 173 526)"/>
+      <rect x="1280" y="620" width="24" height="11" rx="2" fill="#ff6900" transform="rotate(36 1292 625)"/>
+      <rect x="1120" y="720" width="26" height="12" rx="2" fill="#ff8a3a" transform="rotate(-20 1133 726)"/>
+    </g>
+    <!-- circles -->
+    <g>
+      <circle cx="240" cy="150" r="8" fill="#ff8a3a"/>
+      <circle cx="470" cy="120" r="7" fill="#ff6900"/>
+      <circle cx="690" cy="160" r="8" fill="#ffc28f"/>
+      <circle cx="900" cy="130" r="7" fill="#e65a00"/>
+      <circle cx="1080" cy="170" r="8" fill="#ff9d57"/>
+      <circle cx="1300" cy="220" r="8" fill="#ff6900"/>
+      <circle cx="1440" cy="180" r="7" fill="#ff8a3a"/>
+      <circle cx="1200" cy="330" r="8" fill="#ffc28f"/>
+      <circle cx="1420" cy="380" r="7" fill="#ff6900"/>
+      <circle cx="1340" cy="520" r="8" fill="#ff9d57"/>
+      <circle cx="110" cy="430" r="7" fill="#ff8a3a"/>
+      <circle cx="220" cy="620" r="8" fill="#ff6900"/>
+      <circle cx="1220" cy="560" r="7" fill="#e65a00"/>
+      <circle cx="1460" cy="640" r="8" fill="#ff9d57"/>
+    </g>
+    <!-- triangles -->
+    <g>
+      <path d="M620 230 l16 26 l-32 0 z" fill="#ff6900" transform="rotate(20 620 243)"/>
+      <path d="M1020 300 l16 26 l-32 0 z" fill="#ff9d57" transform="rotate(-25 1020 313)"/>
+      <path d="M1380 230 l16 26 l-32 0 z" fill="#e65a00" transform="rotate(35 1380 243)"/>
+      <path d="M150 200 l16 26 l-32 0 z" fill="#ff8a3a" transform="rotate(-18 150 213)"/>
+      <path d="M1300 700 l16 26 l-32 0 z" fill="#ff6900" transform="rotate(28 1300 713)"/>
+      <path d="M1180 470 l16 26 l-32 0 z" fill="#ffc28f" transform="rotate(-30 1180 483)"/>
+    </g>
+    <!-- squiggles -->
+    <g fill="none" stroke-width="5" stroke-linecap="round">
+      <path d="M820 220 q12 -14 24 0 q12 14 24 0" stroke="#ff6900"/>
+      <path d="M1140 130 q12 -14 24 0 q12 14 24 0" stroke="#ff9d57"/>
+      <path d="M1380 560 q12 -14 24 0 q12 14 24 0" stroke="#e65a00"/>
+      <path d="M300 360 q12 -14 24 0 q12 14 24 0" stroke="#ff8a3a"/>
+    </g>
+  </g>
+</svg>

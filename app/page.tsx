@@ -2,7 +2,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/home/Hero';
 import Starlink from './components/home/Starlink';
 import Services from './components/Services';
-import Testimonials from './components/Testimonials';
+import AcimaFinancing from './components/AcimaFinancing';
 import Footer from './components/Footer';
 import GrowingNetwork from './components/GrowingNetwork';
 import CallToAction from './components/CallToAction';
@@ -19,7 +19,7 @@ return (
 
 
 <Services />
-<Testimonials />
+<AcimaFinancing />
 
 
 <CallToAction />

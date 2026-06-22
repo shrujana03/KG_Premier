@@ -11,25 +11,12 @@ import {
   FiTrendingUp,
   FiUsers,
   FiCheckCircle,
-  FiBriefcase,
 } from 'react-icons/fi';
 
 export default function OpeningsList({ jobs }) {
-  const [revealed, setRevealed] = useState(false);
   const [selectedState, setSelectedState] = useState('all');
   const states = ['all', ...new Set(jobs.map((j) => j.state).filter(Boolean))].sort();
   const filtered = selectedState === 'all' ? jobs : jobs.filter((j) => j.state === selectedState);
-
-  if (!revealed) {
-    return (
-      <div className="max-w-3xl mx-auto mt-12 text-center">
-        <button onClick={() => setRevealed(true)} className="btn-primary text-lg">
-          <FiBriefcase className="w-5 h-5" />
-          View Open Positions
-        </button>
-      </div>
-    );
-  }
 
   return (
     <div className="max-w-3xl mx-auto mt-12">

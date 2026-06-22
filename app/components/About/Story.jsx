@@ -6,7 +6,7 @@ import { FiCalendar, FiAward, FiMap } from 'react-icons/fi';
 
 export default function Story() {
     const stats = [
-      { icon: FiCalendar, value: '10+', label: 'Years in Business' },
+      { icon: FiCalendar, value: '25+', label: 'Years in Business' },
       { icon: FiAward, value: '#1', label: 'Regional Dealer' },
       { icon: FiMap, value: '9', label: 'States & Growing' },
     ];

@@ -80,9 +80,6 @@ export default function Starlink() {
 
   return (
     <section className="relative bg-black overflow-hidden">
-      {/* Thin brand-color seam bridging the white hero into this dark section */}
-      <div className="h-1.5 bg-primary-500" />
-
       <div className="overflow-hidden">
         <motion.div
           className="flex"
@@ -93,16 +90,17 @@ export default function Starlink() {
           {/* Panel 1 — bold Starlink intro */}
           <div className="w-full shrink-0 relative min-h-[560px] flex items-center justify-center px-6 py-20">
             <img
-              src="https://images.unsplash.com/photo-1750346230294-e3d85724572c?w=1600&q=80&auto=format&fit=crop"
+              src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1600&q=80&auto=format&fit=crop"
               alt=""
-              className="absolute inset-0 w-full h-full object-cover"
+              className="absolute inset-0 w-full h-full object-cover grayscale"
             />
-            <div className="absolute inset-0 bg-black/55" />
+            {/* heavy black wash keeps the section monochrome */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-black/70" />
             <div className="relative z-10 text-center px-4">
-              <span className="inline-block mb-5 px-4 py-1.5 rounded-full bg-primary-500/15 text-primary-400 text-sm font-bold border border-primary-500/30 tracking-wide uppercase">
+              <span className="inline-block mb-5 px-4 py-1.5 rounded-full bg-white/10 text-white text-sm font-bold border border-white/25 tracking-wide uppercase">
                 Now Available at KG Premier
               </span>
-              <h2 className="text-7xl sm:text-8xl md:text-9xl font-black tracking-tight text-white mb-4">
+              <h2 className="text-6xl sm:text-7xl md:text-[9rem] lg:text-[11rem] font-black tracking-tight text-white leading-none mb-4">
                 STARLINK
               </h2>
               <p className="text-xl sm:text-2xl text-white/90 max-w-xl mx-auto">

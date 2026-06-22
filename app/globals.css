@@ -12,21 +12,23 @@
   --color-primary-800: #9c3700;
   --color-primary-900: #7a2c00;
 
-  --color-secondary-50: #f8fafc;
-  --color-secondary-100: #f1f5f9;
-  --color-secondary-200: #e2e8f0;
-  --color-secondary-300: #cbd5e1;
-  --color-secondary-400: #94a3b8;
-  --color-secondary-500: #64748b;
-  --color-secondary-600: #475569;
-  --color-secondary-700: #334155;
-  --color-secondary-800: #1e293b;
-  --color-secondary-900: #0f172a;
+  /* Neutral charcoal scale — true black/grey so the palette reads orange + black, not navy */
+  --color-secondary-50: #fafafa;
+  --color-secondary-100: #f4f4f5;
+  --color-secondary-200: #e7e7ea;
+  --color-secondary-300: #d2d2d6;
+  --color-secondary-400: #a1a1aa;
+  --color-secondary-500: #71717a;
+  --color-secondary-600: #52525b;
+  --color-secondary-700: #34343a;
+  --color-secondary-800: #1b1b1f;
+  --color-secondary-900: #0c0c0e;
 
-  --color-amber-50: #fef6e7;
-  --color-amber-100: #fde9bf;
-  --color-amber-500: #f7901e;
-  --color-amber-600: #dc7c0f;
+  /* Amber retained for back-compat but mapped onto the orange brand so accents never fight */
+  --color-amber-50: #fff4ec;
+  --color-amber-100: #ffe1c7;
+  --color-amber-500: #ff7a1f;
+  --color-amber-600: #e65a00;
 }
 
 html, body, #root {
@@ -109,4 +111,34 @@ html, body, #root {
 .btn-ghost:hover {
   background-color: rgba(255, 255, 255, 0.12);
   border-color: #fff;
+}
+
+/* Solid black pill — used for the CTA sitting on the orange header */
+.btn-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  padding: 1rem 2rem;
+  color: #fff;
+  background-color: var(--color-secondary-900);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+.btn-dark:hover {
+  background-color: #000;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+  transform: translateY(-1px);
+}
+
+/* Reusable surface card with a soft lift on hover */
+.card-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px -16px rgba(12, 12, 14, 0.25);
 }

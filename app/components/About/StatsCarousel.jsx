@@ -25,7 +25,7 @@ const slides = [
   {
     id: 'years',
     title: 'Years of Service',
-    value: '13',
+    value: '25',
     subtitle: 'Years of Service',
     icon: FiClock,
     gradient: 'from-orange-500 to-orange-600',

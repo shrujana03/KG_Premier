@@ -5,7 +5,6 @@ import Story from '../components/About/Story';
 import StatsCarousel from '../components/About/StatsCarousel';
 import MissionVision from '../components/About/MissionVision';
 import Values from '../components/About/Values';
-import JourneyTimeline from '../components/About/JourneyTimeline';
 
 export const metadata = {
   title: 'About — KG Premier',
@@ -29,8 +28,6 @@ export default function AboutPage() {
         <MissionVision />
 
         <Values />
-
-        <JourneyTimeline />
       </main>
 
       <Footer />
